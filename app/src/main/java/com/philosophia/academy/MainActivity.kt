@@ -290,3 +290,143 @@ class MainActivity : Activity() {
     private fun dp(value: Int): Int =
         (value * resources.displayMetrics.density).toInt()
 }
+
+data class Philosopher(
+    val id: Int,
+    val category: String,
+    val nameAr: String,
+    val nameEn: String,
+    val dates: String,
+    val summaryAr: String,
+    val summaryEn: String,
+    val ideasAr: String,
+    val ideasEn: String,
+    val worksAr: String,
+    val worksEn: String
+)
+
+object PhilosopherRepository {
+
+    val all = listOf(
+        Philosopher(
+            1, "islamic",
+            "الفارابي", "Al-Farabi", "872–950",
+            "فيلسوف مسلم اهتم بالمنطق والسياسة والأخلاق.",
+            "Muslim philosopher interested in logic, politics and ethics.",
+            "المدينة الفاضلة والعقل والسعادة.",
+            "Virtuous city, intellect and happiness.",
+            "آراء أهل المدينة الفاضلة.",
+            "The Virtuous City."
+        ),
+        Philosopher(
+            2, "islamic",
+            "ابن سينا", "Avicenna", "980–1037",
+            "فيلسوف وطبيب مسلم ومن أبرز أعلام الفلسفة.",
+            "Muslim philosopher and physician.",
+            "الوجود والماهية والنفس والعقل.",
+            "Existence, essence, soul and intellect.",
+            "كتاب الشفاء والقانون في الطب.",
+            "The Book of Healing and The Canon of Medicine."
+        ),
+        Philosopher(
+            3, "islamic",
+            "الغزالي", "Al-Ghazali", "1058–1111",
+            "عالم ومفكر مسلم ناقش العقل والإيمان.",
+            "Muslim scholar who explored reason and faith.",
+            "المعرفة والشك والأخلاق والتصوف.",
+            "Knowledge, doubt, ethics and mysticism.",
+            "إحياء علوم الدين وتهافت الفلاسفة.",
+            "Revival of Religious Sciences."
+        ),
+        Philosopher(
+            4, "islamic",
+            "ابن رشد", "Averroes", "1126–1198",
+            "فيلسوف أندلسي دافع عن التفكير العقلي.",
+            "Andalusian philosopher who defended rational inquiry.",
+            "العقل والتأويل والفلسفة والدين.",
+            "Reason, interpretation, philosophy and religion.",
+            "تهافت التهافت وفصل المقال.",
+            "The Incoherence of the Incoherence."
+        ),
+        Philosopher(
+            5, "islamic",
+            "ابن خلدون", "Ibn Khaldun", "1332–1406",
+            "مؤرخ ومفكر ومؤسس علم الاجتماع.",
+            "Historian and thinker, pioneer of sociology.",
+            "العمران والعصبية والدولة.",
+            "Civilization, social cohesion and state.",
+            "المقدمة.",
+            "The Muqaddimah."
+        ),
+        Philosopher(
+            6, "western",
+            "سقراط", "Socrates", "470–399 BCE",
+            "فيلسوف يوناني اشتهر بالحوار وطرح الأسئلة.",
+            "Greek philosopher known for dialogue and questioning.",
+            "الأخلاق والمعرفة والحقيقة.",
+            "Ethics, knowledge and truth.",
+            "لم يترك مؤلفات مكتوبة.",
+            "No surviving written works."
+        ),
+        Philosopher(
+            7, "western",
+            "أفلاطون", "Plato", "427–347 BCE",
+            "فيلسوف يوناني وتلميذ سقراط.",
+            "Greek philosopher and student of Socrates.",
+            "المثل والعدالة والنفس.",
+            "Forms, justice and soul.",
+            "الجمهورية والمأدبة.",
+            "The Republic and Symposium."
+        ),
+        Philosopher(
+            8, "western",
+            "أرسطو", "Aristotle", "384–322 BCE",
+            "فيلسوف يوناني أسهم في المنطق والأخلاق.",
+            "Greek philosopher who shaped logic and ethics.",
+            "المنطق والسببية والفضيلة.",
+            "Logic, causality and virtue.",
+            "الأخلاق النيقوماخية والسياسة.",
+            "Nicomachean Ethics and Politics."
+        ),
+        Philosopher(
+            9, "western",
+            "ديكارت", "René Descartes", "1596–1650",
+            "فيلسوف فرنسي من رواد الفلسفة الحديثة.",
+            "French pioneer of modern philosophy.",
+            "الشك المنهجي والعقل واليقين.",
+            "Methodical doubt, reason and certainty.",
+            "تأملات في الفلسفة الأولى.",
+            "Meditations on First Philosophy."
+        ),
+        Philosopher(
+            10, "western",
+            "نيتشه", "Friedrich Nietzsche", "1844–1900",
+            "فيلسوف ألماني اشتهر بنقد الأخلاق التقليدية.",
+            "German philosopher known for criticizing traditional morality.",
+            "إرادة القوة وإعادة تقييم القيم.",
+            "Will to power and revaluation of values.",
+            "هكذا تكلم زرادشت وما وراء الخير والشر.",
+            "Thus Spoke Zarathustra."
+        ),
+        Philosopher(
+            11, "western",
+            "إيمانويل كانط", "Immanuel Kant", "1724–1804",
+            "فيلسوف ألماني من أهم فلاسفة عصر التنوير.",
+            "German philosopher of the Enlightenment.",
+            "العقل والأخلاق والمعرفة.",
+            "Reason, morality and knowledge.",
+            "نقد العقل المحض.",
+            "Critique of Pure Reason."
+        ),
+        Philosopher(
+            12, "western",
+            "جان جاك روسو", "Jean-Jacques Rousseau", "1712–1778",
+            "فيلسوف ومفكر سياسي فرنسي.",
+            "French philosopher and political thinker.",
+            "العقد الاجتماعي والحرية والإرادة العامة.",
+            "Social contract, freedom and general will.",
+            "العقد الاجتماعي.",
+            "The Social Contract."
+        )
+    )
+}
