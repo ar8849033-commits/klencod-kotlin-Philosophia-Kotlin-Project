@@ -1,0 +1,9 @@
+<resources>
+    <color name="ivory">#F8F6F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="gold">#A88950</color>
+    <color name="gold_dark">#806638</color>
+    <color name="ink">#282820</color>
+    <color name="muted">#777469</color>
+    <color name="line">#E9E3D7</color>
+</resources>
